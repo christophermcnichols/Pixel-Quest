@@ -1,0 +1,6 @@
+I believe this is not necessary due to the liscence above, 
+but I did not create this file, and I do not claim to have created any part of these font files.
+
+I have not modified these files in any way, and have download the files for my own use from https://www.fontsquirrel.com
+As far as I am aware, all credit for this work goes to Apache.org, 
+who I commend on their vast collection of free, open-source code/projects
